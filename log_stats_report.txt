@@ -1,0 +1,4 @@
+error_lines : 4
+warning_lines : 2
+info_lines : 2
+total_lines : 8
