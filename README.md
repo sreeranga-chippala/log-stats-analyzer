@@ -59,15 +59,21 @@ A new file log_stats_report.txt will be created with the analyzed summary.
 🧠 Sample Input
 
 [2024-11-12 09:10:11] INFO Server started
+
 [2024-11-12 09:12:45] WARNING High memory usage
+
 [2024-11-12 09:13:22] ERROR Failed to connect to database
+
 [2024-11-12 09:14:30] INFO Request processed
 
 🧾 Sample Output
 
 error_lines : 1
+
 warning_lines : 1
+
 info_lines : 2
+
 total_lines : 4
 
 🧰 Concepts Demonstrated
