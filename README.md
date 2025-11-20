@@ -45,6 +45,7 @@ log-stats-analyzer/
 1️⃣ Clone the Repository
 
 git clone https://github.com/sreeranga-chippala/log-stats-analyzer.git
+
 cd log-stats-analyzer
 
 2️⃣ Run the Program
